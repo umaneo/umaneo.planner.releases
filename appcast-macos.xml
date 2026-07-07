@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Umaneo Planner (macos)</title>
+    <item>
+      <title>Version 0.0.1</title>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
+      <pubDate>Tue, 07 Jul 2026 21:23:46 +0000</pubDate>
+      <enclosure url="https://github.com/umaneo/umaneo.planner.releases/releases/download/v0.0.1/Planner-0.0.1-macos.zip" sparkle:edSignature="03O9O0SX6Q0SkEzVTt+n8EusBNDsQQgM+3bUuA+cSUeU6syod2YG6pvkVNKju5ND5A4ETZL0KiRJ1QplLUcEAA==" length="22500480" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>

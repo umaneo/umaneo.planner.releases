@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Umaneo Planner (windows)</title>
+    <item>
+      <title>Version 0.0.1</title>
+      <pubDate>Tue, 07 Jul 2026 21:23:46 +0000</pubDate>
+      <enclosure url="https://github.com/umaneo/umaneo.planner.releases/releases/download/v0.0.1/PlannerSetup-0.0.1.exe"
+                 sparkle:version="0.0.1+4"
+                 sparkle:shortVersionString="0.0.1"
+                 sparkle:os="windows"
+                 sparkle:dsaSignature="MD4CHQDOaTH00g5F+Fm8CI5wkLmN/h3f0I6BArMRqLKfAh0A9lKHrHCbEXhf+iuF5bq2CelyxA+o+49A/mYbGQ=="
+                 sparkle:installerArguments="/SILENT /SP-"
+                 length="13148694"
+                 type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
