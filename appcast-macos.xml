@@ -3,12 +3,12 @@
   <channel>
     <title>Umaneo Planner (macos)</title>
     <item>
-      <title>Version 0.0.1</title>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
+      <title>Version 0.2.0</title>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.15</sparkle:minimumSystemVersion>
-      <pubDate>Tue, 07 Jul 2026 21:23:46 +0000</pubDate>
-      <enclosure url="https://github.com/umaneo/umaneo.planner.releases/releases/download/v0.0.1/Planner-0.0.1-macos.zip" sparkle:edSignature="03O9O0SX6Q0SkEzVTt+n8EusBNDsQQgM+3bUuA+cSUeU6syod2YG6pvkVNKju5ND5A4ETZL0KiRJ1QplLUcEAA==" length="22500480" type="application/octet-stream"/>
+      <pubDate>Wed, 08 Jul 2026 16:23:31 +0000</pubDate>
+      <enclosure url="https://github.com/umaneo/umaneo.planner.releases/releases/download/v0.2.0/Planner-0.2.0-macos.zip" sparkle:edSignature="5WecY55xLu3pTmhTNyvcodEdgu+cRHl8rc8HVZNK4SQzsUHQXAH6HnWaPl/E1dZ9mYxb++4Uj5ytBnLfiWPADg==" length="22500624" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
