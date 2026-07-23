@@ -3,15 +3,15 @@
   <channel>
     <title>Umaneo Planner (windows)</title>
     <item>
-      <title>Version 0.4.0</title>
-      <pubDate>Thu, 09 Jul 2026 15:17:12 +0000</pubDate>
-      <enclosure url="https://github.com/umaneo/umaneo.planner.releases/releases/download/v0.4.0/PlannerSetup-0.4.0.exe"
-                 sparkle:version="0.4.0+7"
-                 sparkle:shortVersionString="0.4.0"
+      <title>Version 0.5.0</title>
+      <pubDate>Thu, 23 Jul 2026 13:14:55 +0000</pubDate>
+      <enclosure url="https://github.com/umaneo/umaneo.planner.releases/releases/download/v0.5.0/PlannerSetup-0.5.0.exe"
+                 sparkle:version="0.5.0+8"
+                 sparkle:shortVersionString="0.5.0"
                  sparkle:os="windows"
-                 sparkle:dsaSignature="MD0CHCZ1vXLjxPm/hTV9m5CsG5SvKm0fTvqSd8FpsukCHQDaZAO9HEicpUkFsAYvQtk2OTvfYJyfI0UXFArl"
+                 sparkle:dsaSignature="MD4CHQCNDaQFHHhZ2lBfKZNnPLHFx+vBk/N1QE0n5LqQAh0AnPQTHSubsTrS3jTjCP9CyyF926qTzVPStXsjOA=="
                  sparkle:installerArguments="/SILENT /SP-"
-                 length="13131717"
+                 length="13243829"
                  type="application/octet-stream"/>
     </item>
   </channel>
